@@ -1,0 +1,50 @@
+{
+  "name": "dsh-plugin-bailian-quota",
+  "version": "0.2.1",
+  "description": "查看阿里云百炼平台额度与代金券的 DeepSeek Harness 插件（费用与成本 OpenAPI）",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node test/run-all.mjs"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "aliyun",
+    "bailian",
+    "quota",
+    "coupon"
+  ],
+  "author": "qixia671",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qixia671/dsh-plugin-bailian-quota.git"
+  },
+  "homepage": "https://github.com/qixia671/dsh-plugin-bailian-quota",
+  "bugs": {
+    "url": "https://github.com/qixia671/dsh-plugin-bailian-quota/issues"
+  }
+}
